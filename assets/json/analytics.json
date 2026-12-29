@@ -1,5 +1,5 @@
 {
-  "totalPageViews": 3207,
+  "totalPageViews": 3209,
   "lastUpdated": "2026-12-29",
   "geoData": [
     {
@@ -8,7 +8,7 @@
     },
     {
       "country": "United States",
-      "visitors": 1096
+      "visitors": 1097
     },
     {
       "country": "China",
@@ -55,12 +55,12 @@
       "visitors": 6
     },
     {
-      "country": "Poland",
+      "country": "India",
       "visitors": 6
     },
     {
-      "country": "India",
-      "visitors": 5
+      "country": "Poland",
+      "visitors": 6
     },
     {
       "country": "France",
