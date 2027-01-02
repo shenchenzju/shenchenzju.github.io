@@ -1,5 +1,5 @@
 {
-  "totalPageViews": 3219,
+  "totalPageViews": 3224,
   "lastUpdated": "2027-01-02",
   "geoData": [
     {
@@ -8,11 +8,11 @@
     },
     {
       "country": "United States",
-      "visitors": 1101
+      "visitors": 1102
     },
     {
       "country": "China",
-      "visitors": 416
+      "visitors": 419
     },
     {
       "country": "Japan",
@@ -27,12 +27,12 @@
       "visitors": 27
     },
     {
-      "country": "United Kingdom",
+      "country": "Germany",
       "visitors": 18
     },
     {
-      "country": "Germany",
-      "visitors": 17
+      "country": "United Kingdom",
+      "visitors": 18
     },
     {
       "country": "South Korea",
